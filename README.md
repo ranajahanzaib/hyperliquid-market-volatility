@@ -31,15 +31,47 @@ Minutes without trades are omitted from the source. The current computation only
 
 ## Screenshots
 
-| View                                                                                                                                                                                | Preview                                                          |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| **Daily Volatility Estimators** — Gated UTC daily close-to-close, downside/upside RV, bipower & jump variation, Parkinson, Garman–Klass, Rogers–Satchell, and Yang–Zhang estimates. | ![Daily Volatility Estimators](docs/screenshots/estimators.png)  |
-| **Historical Regime Matrix** — Causal historical-percentile volatility regimes across the 40-market research selection.                                                             | ![Historical Regime Matrix](docs/screenshots/regime-heatmap.png) |
-| **Volatility Events** — Causal rolling z-score anomaly detection with severity classification and prior baseline context.                                                           | ![Volatility Events](docs/screenshots/events.png)                |
-| **Volatility Clustering** — ACF/PACF persistence diagnostics, Ljung–Box Q, and ARCH LM tests on observed returns.                                                                   | ![Volatility Clustering](docs/screenshots/clustering.png)        |
-| **Hourly Regimes** — Causal trailing-percentile hourly volatility series with Low, Medium, and High regime bands.                                                                   | ![Hourly Regimes](docs/screenshots/regimes.png)                  |
-| **Aligned Correlations** — Exact-timestamp pairwise return, absolute-return, and squared-return correlation matrix.                                                                 | ![Aligned Correlations](docs/screenshots/correlations.png)       |
-| **Held-Out Evaluation** — Chronological purged test-split MAE, RMSE, QLIKE, and bias for historical and EWMA baselines.                                                             | ![Held-Out Evaluation](docs/screenshots/evaluation.png)          |
+### Daily Volatility Estimators
+
+Gated UTC daily close-to-close, downside/upside RV, bipower & jump variation, Parkinson, Garman–Klass, Rogers–Satchell, and Yang–Zhang estimates.
+
+![Daily Volatility Estimators](docs/screenshots/estimators.png)
+
+### Historical Regime Matrix
+
+Causal historical-percentile volatility regimes across the 40-market research selection.
+
+![Historical Regime Matrix](docs/screenshots/regime-heatmap.png)
+
+### Volatility Events
+
+Causal rolling z-score anomaly detection with severity classification and prior baseline context.
+
+![Volatility Events](docs/screenshots/events.png)
+
+### Volatility Clustering
+
+ACF/PACF persistence diagnostics, Ljung–Box Q, and ARCH LM tests on observed returns.
+
+![Volatility Clustering](docs/screenshots/clustering.png)
+
+### Hourly Regimes
+
+Causal trailing-percentile hourly volatility series with Low, Medium, and High regime bands.
+
+![Hourly Regimes](docs/screenshots/regimes.png)
+
+### Aligned Correlations
+
+Exact-timestamp pairwise return, absolute-return, and squared-return correlation matrix.
+
+![Aligned Correlations](docs/screenshots/correlations.png)
+
+### Held-Out Evaluation
+
+Chronological purged test-split MAE, RMSE, QLIKE, and bias for historical and EWMA baselines.
+
+![Held-Out Evaluation](docs/screenshots/evaluation.png)
 
 ## Architecture
 
