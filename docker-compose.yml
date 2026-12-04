@@ -1,0 +1,39 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    environment:
+      API_BIND: 0.0.0.0:8080
+      OBSERVATORY_DB: /data/processed/observatory.duckdb
+      WEB_ORIGIN: http://localhost:3000
+    volumes:
+      - ./data:/data:ro
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    environment:
+      OBSERVATORY_API_URL: http://api:8080
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+
+  processor:
+    build:
+      context: .
+      dockerfile: research/Dockerfile
+    profiles: ["processor"]
+    command: ["process"]
+    environment:
+      OBSERVATORY_RAW_DIR: /data/raw/candles_1m
+      OBSERVATORY_PROCESSED_DIR: /data/processed
+    volumes:
+      - ./data:/data
