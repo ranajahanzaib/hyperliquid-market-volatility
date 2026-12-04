@@ -1,46 +1,28 @@
-## Contributing
+# Contributing
 
-We welcome contributions of all kinds to improve this project! Here's how you can get involved:
+Contributions to Volatility Observatory are welcome. Before making a change,
+review the [README](README.md), [methodology](docs/methodology.md), and
+[implementation status](docs/implementation-status.md) so proposed behavior and
+data limitations stay clear.
 
-1. **Fork the Repository**: Start by forking the repository to your GitHub account.
+## Development setup
 
-2. **Clone Your Fork**: Clone the forked repository to your local machine:
+Install the required Rust, Node.js, pnpm, Python, uv, and Make versions, then
+follow the [quick start](README.md#quick-start). Use a feature branch for each
+change.
 
-   ```bash
-   git clone <repo_url>
-   cd repo_dir
-   ```
+## Changes and pull requests
 
-3. **Create a Branch**: Create a new branch for your feature or bug fix:
+- Keep analyses reproducible and label unavailable or incomplete results as
+  such. Do not fill missing observations with synthetic values unless the
+  behavior is explicitly documented and selected by the user.
+- Add or update tests when changing behavior. Run `make test`, `make lint`, and
+  `make build` when the change affects the corresponding components.
+- Update public documentation when commands, data handling, methods, or API
+  behavior change.
+- Open a pull request with a concise summary, rationale, and relevant test or
+  validation results. Note any known limitations and compatibility changes.
 
-   ```bash
-   git checkout -b feature-name
-   ```
-
-4. **Make Changes**: Make your changes to the codebase. Be sure to follow existing code style and conventions.
-
-5. **Commit Changes**: Commit your changes with a clear and descriptive message:
-
-   ```bash
-   git commit -m "Add detailed description of the changes"
-   ```
-
-6. **Push Changes**: Push your changes to your fork:
-
-   ```bash
-   git push origin feature-name
-   ```
-
-7. **Submit a Pull Request**: Open a pull request from your branch to the main repository's branch. Include a detailed description of your changes and the problem they solve.
-
-8. **Review and Feedback**: Participate in the review process. Make any requested changes, and your contribution will be merged!
-
-### Guidelines
-
-- Ensure your code follows the existing style and conventions.
-- Include tests for any new functionality or bug fixes.
-- Write clear, concise commit messages and pull request descriptions.
-
-### Issues
-
-Feel free to report bugs or suggest enhancements by creating an issue. Be sure to include detailed information about the problem and, if possible, steps to reproduce it.
+For defects or proposed features, use the repository's GitHub issue templates.
+Security concerns should follow the private reporting process in
+[SECURITY.md](.github/SECURITY.md).

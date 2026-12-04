@@ -59,9 +59,7 @@ representative at an online or offline event.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders responsible for enforcement at
-[INSERT CONTACT METHOD].
-All complaints will be reviewed and investigated promptly and fairly.
+reported privately through the repository's GitHub [Security Advisories](https://github.com/ranajahanzaib/hyperliquid-market-volatility/security/advisories/new) page. Identify the report as a Code of Conduct concern. Reports will be reviewed privately and handled fairly. Do not include sensitive personal information in a public issue.
 
 All community leaders are obligated to respect the privacy and security of the
 reporter of any incident.
