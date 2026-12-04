@@ -1,0 +1,14 @@
+{
+  "name": "volatility-observatory",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter @observatory/web dev",
+    "build": "pnpm --filter @observatory/web build",
+    "lint": "pnpm --filter @observatory/web lint",
+    "typecheck": "pnpm --filter @observatory/web exec tsc --noEmit",
+    "api": "cargo run -p observatory-api",
+    "ingest": "uv run --project research python -m observatory.pipeline ingest",
+    "process": "uv run --project research python -m observatory.pipeline process",
+    "test": "cargo test --workspace && uv run --project research pytest"
+  }
+}

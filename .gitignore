@@ -1,76 +1,43 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# Local configuration and credentials
+.env*
+!.env.example
 
-# Dependencies
-node_modules
-test/node_modules
-.pnp
-.pnp.js
+# Dependencies and language caches
+node_modules/
+.pnpm-store/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
 
-# Testing
-coverage
-.nyc_output
-test/**/out*
-test/**/next-env.d.ts
-.DS_Store
-e2e-tests
-test/tmp/**
-
-
-# Production
-build
-dist
-.next
-target
-.out
-
-# Editors
-**/.idea
-**/.#*
-
-# Examples
-examples/**/out
-examples/**/.env*.local
-
-pr-stats.md
-test-timings.json
-
-# Vercel
-.vercel
-.now
-
-# Cache
+# Build output and coverage
+.next/
+out/
+build/
+dist/
+target/
+coverage/
 *.tsbuildinfo
+apps/web/AGENTS.md
 
-# Misc
+# Local data and analytical stores
+data/raw/
+data/normalized/
+data/processed/
+data/models/
+data/manifests/
+*.duckdb
+*.duckdb.wal
+
+# Editor and operating-system files
 .DS_Store
-.env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-# Logs
+.idea/
+.vscode/
 *.log
-pids
-*.cpuprofile
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
 
-
-# Firebase
-.firebase
-
-# Flutter
-.dart_tool
-.idea
-.pub-cache
-.packages
-
-# Comment following line if you'd like to commit and push google-services.json to GitHub
-*google-services.json
-
-# Python
-venv
-
+# Local project planning notes
 PLAN.md

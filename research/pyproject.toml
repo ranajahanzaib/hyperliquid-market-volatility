@@ -1,0 +1,21 @@
+[project]
+name = "volatility-observatory-research"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "polars",
+    "duckdb",
+    "pyarrow",
+    "numpy>=2.5.5",
+    "scipy>=1.18.1",
+    "statsmodels>=0.15.0",
+    "scikit-learn>=1.9.1",
+    "arch>=9.0.0",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
